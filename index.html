@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Absensi Rapat | Madrasah Sirojul Hikmah</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p>Madrasah Sirojul Hikmah</p>
+  <h1 id="judul">Absensi Kedatangan Rapat</h1>
+  <p id="info"></p>
+</header>
+<main>
+  <p id="pesan" role="status">Memeriksa kode QR…</p>
+  <form id="form" hidden>
+    <label for="peserta">Nama Anda</label>
+    <select id="peserta"></select>
+    <div id="tamu" hidden>
+      <label for="nama">Nama lengkap</label>
+      <input id="nama" maxlength="80" autocomplete="name">
+      <label for="jabatan">Jabatan atau instansi</label>
+      <input id="jabatan" maxlength="80">
+    </div>
+    <label for="ttd">Tanda tangan di kotak ini</label>
+    <canvas id="ttd" width="320" height="160"></canvas>
+    <button type="button" id="hapus" class="kedua">Hapus tanda tangan</button>
+    <button id="kirim">Catat kehadiran</button>
+  </form>
+</main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
